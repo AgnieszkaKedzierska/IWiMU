@@ -78,6 +78,35 @@ def wnioskuj_wstecz(baza, cel, fakty, zapytaj, slad=None, powod=None):
     fakty[cel] = None
     return None
 
+def opisz_regule(regula):
+    warunki = " ORAZ ".join(
+        f"{a} {op} {w!r}"
+        for a, op, w in regula["jesli"]
+    )
+    atrybut, wartosc = regula["to"]
+    return f"{regula['id']}: JEŚLI {warunki} TO {atrybut} = {wartosc!r}"
+
+
+def wyjasnij_jak(baza, slad):
+    po_id = {r["id"]: r for r in baza["reguly"]}
+    kroki = []
+
+    for nr, id_reguly in enumerate(slad, start=1):
+        regula = po_id[id_reguly]
+        kroki.append(f"{nr}. {opisz_regule(regula)}")
+        kroki.append(f"    → {regula['metafora']}")
+
+    return kroki
+
+def coto(baza, slad):
+    po_id = {r["id"]: r for r in baza["reguly"]}
+
+    for id_reguly in reversed(slad):
+        regula = po_id[id_reguly]
+        if regula.get("coto"):
+            return regula["coto"]
+
+    return None
 
 def zapytaj_konsola(baza):
     """Pytanie w konsoli. Sprawdza odpowiedź, bo literówka („Tak”, „popoludnie”) dałaby ciche None."""
@@ -86,6 +115,12 @@ def zapytaj_konsola(baza):
         podpowiedz = f" ({'/'.join(opis['wartosci'])})" if "wartosci" in opis else ""
         while True:
             odp = input(f"{opis.get('pytanie', atrybut)}{podpowiedz} ").strip()
+            if odp == "?":
+                if powod is not None:
+                    print("   Pytam, bo sprawdzam regułę:", opisz_regule(powod))
+                else:
+                    print("   Pytanie jest potrzebne do ustalenia decyzji.")
+                continue
             if opis.get("typ") == "liczba":
                 try:
                     return float(odp.replace(",", "."))
@@ -101,7 +136,7 @@ def zapytaj_konsola(baza):
 
 if __name__ == "__main__":
     # Część 5 instrukcji: tu podmieniasz plik bazy i przykładowe fakty na swoje.
-    PLIK_BAZY = Path(__file__).parent / "wiedza" / "moja_dziedzina.json"
+    PLIK_BAZY = Path(__file__).parent.parent / "wiedza" / "moja_dziedzina.json"
     FAKTY = {
         "uczulenie": "nie",
         "czas_opieki": 90,
@@ -116,6 +151,13 @@ if __name__ == "__main__":
     print("=== Wnioskowanie w przód ===")
     fakty, slad = wnioskuj_w_przod(baza, FAKTY)
     print("Wynik:", fakty.get(cel), "| reguły:", " -> ".join(slad))
+
+    print("\n=== Jak doszedłem do wniosku? ===")
+    for krok in wyjasnij_jak(baza, slad):
+        print(krok)
+        
+    print("\n=== Co to jest? ===")
+    print(coto(baza, slad))
 
     print("\n=== Wnioskowanie wstecz ===")
     slad = []

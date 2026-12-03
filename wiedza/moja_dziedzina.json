@@ -10,7 +10,7 @@
     "czas_opieki": {
       "typ": "liczba",
       "pytanie": "Ile minut dziennie na opiekę?",
-      "zakres": [0, 1440]
+      "zakres": [0, 180]
     },
     "wielkosc_mieszkania": {
       "typ": "wybor",
@@ -254,7 +254,7 @@
       ],
       "to": ["zwierze", "pies"],
       "metafora": "Przy dużym mieszkaniu, braku uczulenia, co najmniej godzinie opieki i możliwości spacerów drzewo wskazuje psa.",
-      "coto": "Zwierzę domowe wymagające między innymi regularnych spacerów i opieki."
+      "coto": "Wierny towarzysz, wymagający regularnych spacerów i zabawy."
     },
     {
       "id": "R23",
@@ -276,7 +276,7 @@
       ],
       "to": ["zwierze", "kot"],
       "metafora": "W tej gałęzi brak możliwości spacerów i preferencja „bliski kontakt” prowadzą do wyniku: kot.",
-      "coto": "Zwierzę domowe, z którym można nawiązać bliski kontakt."
+      "coto": "Chodzący własnymi ścieżkami, ale spragniony bliskości."
     }
   ]
 }

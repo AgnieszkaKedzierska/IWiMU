@@ -1,0 +1,283 @@
+{
+  "nazwa": "Zakup zwierzęcia domowego",
+  "cel": "zwierze",
+  "atrybuty": {
+    "uczulenie": {
+      "typ": "wybor",
+      "pytanie": "Czy masz uczulenie na sierść?",
+      "wartosci": ["tak", "nie"]
+    },
+    "czas_opieki": {
+      "typ": "liczba",
+      "pytanie": "Ile minut dziennie na opiekę?",
+      "zakres": [0, 1440]
+    },
+    "wielkosc_mieszkania": {
+      "typ": "wybor",
+      "pytanie": "Jak duże masz mieszkanie?",
+      "wartosci": ["małe", "duże"]
+    },
+    "kontakt": {
+      "typ": "wybor",
+      "pytanie": "Jaki kontakt preferujesz?",
+      "wartosci": ["obserwacja", "bliski kontakt"]
+    },
+    "spacery": {
+      "typ": "wybor",
+      "pytanie": "Czy możesz wyprowadzać na spacery?",
+      "wartosci": ["tak", "nie"]
+    },
+    "kategoria_czasu": {
+      "typ": "wniosek",
+      "wartosci": ["mniej niż 60 minut", "co najmniej 60 minut"]
+    },
+    "profil_opieki": {
+      "typ": "wniosek",
+      "wartosci": ["uczulenie, mniej niż 60 minut", "uczulenie, co najmniej 60 minut, małe mieszkanie", "uczulenie, co najmniej 60 minut, duże mieszkanie", "brak uczulenia, małe mieszkanie, mniej niż 60 minut", "brak uczulenia, małe mieszkanie, co najmniej 60 minut", "brak uczulenia, duże mieszkanie, mniej niż 60 minut", "brak uczulenia, duże mieszkanie, co najmniej 60 minut"]
+    },
+    "zwierze": {
+      "typ": "wniosek",
+      "wartosci": ["rybki akwariowe", "wąż", "gekon", "agama", "żółw", "papuga", "chomik", "świnka morska", "pies", "kot"]
+    }
+  },
+  "reguly": [
+    {
+      "id": "R1",
+      "jesli": [
+        ["czas_opieki", "<", 60],
+        ["uczulenie", "==", "może"]
+      ],
+      "to": ["kategoria_czasu", "mniej niż 60 minut"],
+      "metafora": "Na opiekę przeznaczasz mniej niż godzinę dziennie."
+    },
+    {
+      "id": "R2",
+      "jesli": [
+        ["czas_opieki", ">=", 60]
+      ],
+      "to": ["kategoria_czasu", "co najmniej 60 minut"],
+      "metafora": "Na opiekę przeznaczasz co najmniej godzinę dziennie."
+    },
+    {
+      "id": "R3",
+      "jesli": [
+        ["uczulenie", "==", "tak"],
+        ["kategoria_czasu", "==", "mniej niż 60 minut"]
+      ],
+      "to": ["profil_opieki", "uczulenie, mniej niż 60 minut"],
+      "metafora": "Przy uczuleniu i krótszym czasie opieki drzewo przechodzi od razu do preferowanego kontaktu."
+    },
+    {
+      "id": "R4",
+      "jesli": [
+        ["uczulenie", "==", "tak"],
+        ["kategoria_czasu", "==", "co najmniej 60 minut"],
+        ["wielkosc_mieszkania", "==", "małe"]
+      ],
+      "to": ["profil_opieki", "uczulenie, co najmniej 60 minut, małe mieszkanie"],
+      "metafora": "Przy uczuleniu, co najmniej godzinie opieki i małym mieszkaniu wybieramy odpowiednią gałąź kontaktu."
+    },
+    {
+      "id": "R5",
+      "jesli": [
+        ["uczulenie", "==", "tak"],
+        ["kategoria_czasu", "==", "co najmniej 60 minut"],
+        ["wielkosc_mieszkania", "==", "duże"]
+      ],
+      "to": ["profil_opieki", "uczulenie, co najmniej 60 minut, duże mieszkanie"],
+      "metafora": "Przy uczuleniu, co najmniej godzinie opieki i dużym mieszkaniu wybieramy odpowiednią gałąź kontaktu."
+    },
+    {
+      "id": "R6",
+      "jesli": [
+        ["uczulenie", "==", "nie"],
+        ["wielkosc_mieszkania", "==", "małe"],
+        ["kategoria_czasu", "==", "mniej niż 60 minut"]
+      ],
+      "to": ["profil_opieki", "brak uczulenia, małe mieszkanie, mniej niż 60 minut"],
+      "metafora": "Bez uczulenia, przy małym mieszkaniu i krótszym czasie opieki o wyniku decyduje kontakt."
+    },
+    {
+      "id": "R7",
+      "jesli": [
+        ["uczulenie", "==", "nie"],
+        ["wielkosc_mieszkania", "==", "małe"],
+        ["kategoria_czasu", "==", "co najmniej 60 minut"]
+      ],
+      "to": ["profil_opieki", "brak uczulenia, małe mieszkanie, co najmniej 60 minut"],
+      "metafora": "Bez uczulenia, przy małym mieszkaniu i co najmniej godzinie opieki o wyniku decyduje kontakt."
+    },
+    {
+      "id": "R8",
+      "jesli": [
+        ["uczulenie", "==", "nie"],
+        ["wielkosc_mieszkania", "==", "duże"],
+        ["kategoria_czasu", "==", "mniej niż 60 minut"]
+      ],
+      "to": ["profil_opieki", "brak uczulenia, duże mieszkanie, mniej niż 60 minut"],
+      "metafora": "Bez uczulenia, przy dużym mieszkaniu i krótszym czasie opieki o wyniku decyduje kontakt."
+    },
+    {
+      "id": "R9",
+      "jesli": [
+        ["uczulenie", "==", "nie"],
+        ["wielkosc_mieszkania", "==", "duże"],
+        ["kategoria_czasu", "==", "co najmniej 60 minut"]
+      ],
+      "to": ["profil_opieki", "brak uczulenia, duże mieszkanie, co najmniej 60 minut"],
+      "metafora": "Bez uczulenia, przy dużym mieszkaniu i co najmniej godzinie opieki trzeba najpierw ustalić możliwość spacerów."
+    },
+    {
+      "id": "R10",
+      "jesli": [
+        ["profil_opieki", "==", "uczulenie, mniej niż 60 minut"],
+        ["kontakt", "==", "obserwacja"]
+      ],
+      "to": ["zwierze", "rybki akwariowe"],
+      "metafora": "Przy profilu „uczulenie, mniej niż 60 minut” i preferencji „obserwacja” drzewo wskazuje: rybki akwariowe.",
+      "coto": "Zwierzęta wodne utrzymywane w akwarium, przeznaczone głównie do obserwacji."
+    },
+    {
+      "id": "R11",
+      "jesli": [
+        ["profil_opieki", "==", "uczulenie, mniej niż 60 minut"],
+        ["kontakt", "==", "bliski kontakt"]
+      ],
+      "to": ["zwierze", "wąż"],
+      "metafora": "Przy profilu „uczulenie, mniej niż 60 minut” i preferencji „bliski kontakt” drzewo wskazuje: wąż.",
+      "coto": "Gad o wydłużonym ciele, utrzymywany w odpowiednio przygotowanym terrarium."
+    },
+    {
+      "id": "R12",
+      "jesli": [
+        ["profil_opieki", "==", "uczulenie, co najmniej 60 minut, małe mieszkanie"],
+        ["kontakt", "==", "obserwacja"]
+      ],
+      "to": ["zwierze", "gekon"],
+      "metafora": "Przy profilu „uczulenie, co najmniej 60 minut, małe mieszkanie” i preferencji „obserwacja” drzewo wskazuje: gekon.",
+      "coto": "Niewielka jaszczurka utrzymywana w terrarium."
+    },
+    {
+      "id": "R13",
+      "jesli": [
+        ["profil_opieki", "==", "uczulenie, co najmniej 60 minut, małe mieszkanie"],
+        ["kontakt", "==", "bliski kontakt"]
+      ],
+      "to": ["zwierze", "agama"],
+      "metafora": "Przy profilu „uczulenie, co najmniej 60 minut, małe mieszkanie” i preferencji „bliski kontakt” drzewo wskazuje: agama.",
+      "coto": "Jaszczurka utrzymywana w odpowiednio wyposażonym terrarium."
+    },
+    {
+      "id": "R14",
+      "jesli": [
+        ["profil_opieki", "==", "uczulenie, co najmniej 60 minut, duże mieszkanie"],
+        ["kontakt", "==", "obserwacja"]
+      ],
+      "to": ["zwierze", "żółw"],
+      "metafora": "Przy profilu „uczulenie, co najmniej 60 minut, duże mieszkanie” i preferencji „obserwacja” drzewo wskazuje: żółw.",
+      "coto": "Gad z pancerzem, wymagający warunków dostosowanych do gatunku."
+    },
+    {
+      "id": "R15",
+      "jesli": [
+        ["profil_opieki", "==", "uczulenie, co najmniej 60 minut, duże mieszkanie"],
+        ["kontakt", "==", "bliski kontakt"]
+      ],
+      "to": ["zwierze", "papuga"],
+      "metafora": "Przy profilu „uczulenie, co najmniej 60 minut, duże mieszkanie” i preferencji „bliski kontakt” drzewo wskazuje: papuga.",
+      "coto": "Ptak, który może wchodzić w interakcje z opiekunem."
+    },
+    {
+      "id": "R16",
+      "jesli": [
+        ["profil_opieki", "==", "brak uczulenia, małe mieszkanie, mniej niż 60 minut"],
+        ["kontakt", "==", "obserwacja"]
+      ],
+      "to": ["zwierze", "rybki akwariowe"],
+      "metafora": "Przy profilu „brak uczulenia, małe mieszkanie, mniej niż 60 minut” i preferencji „obserwacja” drzewo wskazuje: rybki akwariowe.",
+      "coto": "Zwierzęta wodne utrzymywane w akwarium, przeznaczone głównie do obserwacji."
+    },
+    {
+      "id": "R17",
+      "jesli": [
+        ["profil_opieki", "==", "brak uczulenia, małe mieszkanie, mniej niż 60 minut"],
+        ["kontakt", "==", "bliski kontakt"]
+      ],
+      "to": ["zwierze", "chomik"],
+      "metafora": "Przy profilu „brak uczulenia, małe mieszkanie, mniej niż 60 minut” i preferencji „bliski kontakt” drzewo wskazuje: chomik.",
+      "coto": "Mały gryzoń domowy."
+    },
+    {
+      "id": "R18",
+      "jesli": [
+        ["profil_opieki", "==", "brak uczulenia, małe mieszkanie, co najmniej 60 minut"],
+        ["kontakt", "==", "obserwacja"]
+      ],
+      "to": ["zwierze", "gekon"],
+      "metafora": "Przy profilu „brak uczulenia, małe mieszkanie, co najmniej 60 minut” i preferencji „obserwacja” drzewo wskazuje: gekon.",
+      "coto": "Niewielka jaszczurka utrzymywana w terrarium."
+    },
+    {
+      "id": "R19",
+      "jesli": [
+        ["profil_opieki", "==", "brak uczulenia, małe mieszkanie, co najmniej 60 minut"],
+        ["kontakt", "==", "bliski kontakt"]
+      ],
+      "to": ["zwierze", "świnka morska"],
+      "metafora": "Przy profilu „brak uczulenia, małe mieszkanie, co najmniej 60 minut” i preferencji „bliski kontakt” drzewo wskazuje: świnka morska.",
+      "coto": "Gryzoń domowy, zwany również kawią domową."
+    },
+    {
+      "id": "R20",
+      "jesli": [
+        ["profil_opieki", "==", "brak uczulenia, duże mieszkanie, mniej niż 60 minut"],
+        ["kontakt", "==", "obserwacja"]
+      ],
+      "to": ["zwierze", "rybki akwariowe"],
+      "metafora": "Przy profilu „brak uczulenia, duże mieszkanie, mniej niż 60 minut” i preferencji „obserwacja” drzewo wskazuje: rybki akwariowe.",
+      "coto": "Zwierzęta wodne utrzymywane w akwarium, przeznaczone głównie do obserwacji."
+    },
+    {
+      "id": "R21",
+      "jesli": [
+        ["profil_opieki", "==", "brak uczulenia, duże mieszkanie, mniej niż 60 minut"],
+        ["kontakt", "==", "bliski kontakt"]
+      ],
+      "to": ["zwierze", "chomik"],
+      "metafora": "Przy profilu „brak uczulenia, duże mieszkanie, mniej niż 60 minut” i preferencji „bliski kontakt” drzewo wskazuje: chomik.",
+      "coto": "Mały gryzoń domowy."
+    },
+    {
+      "id": "R22",
+      "jesli": [
+        ["profil_opieki", "==", "brak uczulenia, duże mieszkanie, co najmniej 60 minut"],
+        ["spacery", "==", "tak"]
+      ],
+      "to": ["zwierze", "pies"],
+      "metafora": "Przy dużym mieszkaniu, braku uczulenia, co najmniej godzinie opieki i możliwości spacerów drzewo wskazuje psa.",
+      "coto": "Zwierzę domowe wymagające między innymi regularnych spacerów."
+    },
+    {
+      "id": "R23",
+      "jesli": [
+        ["profil_opieki", "==", "brak uczulenia, duże mieszkanie, co najmniej 60 minut"],
+        ["spacery", "==", "nie"],
+        ["kontakt", "==", "obserwacja"]
+      ],
+      "to": ["zwierze", "żółw"],
+      "metafora": "W tej gałęzi brak możliwości spacerów i preferencja „obserwacja” prowadzą do wyniku: żółw.",
+      "coto": "Gad z pancerzem, wymagający warunków dostosowanych do gatunku."
+    },
+    {
+      "id": "R24",
+      "jesli": [
+        ["profil_opieki", "==", "brak uczulenia, duże mieszkanie, co najmniej 60 minut"],
+        ["spacery", "==", "nie"],
+        ["kontakt", "==", "bliski kontakt"]
+      ],
+      "to": ["zwierze", "kot"],
+      "metafora": "W tej gałęzi brak możliwości spacerów i preferencja „bliski kontakt” prowadzą do wyniku: kot.",
+      "coto": "Niezależne, ale towarzyskie zwierzę domowe."
+    }
+  ]
+}

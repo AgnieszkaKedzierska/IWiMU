@@ -54,3 +54,40 @@ w tej gałęzi drzewa prowadzi do wyboru psa.
 Test pokazuje, że kolejność reguł ma wpływ na wynik
 wnioskowania. Konflikt został celowo wywołany na kopii
 bazy wiedzy, bez modyfikowania oryginalnego pliku dziedziny.
+
+
+
+### Moduł wyjaśnień
+
+System obsługuje trzy rodzaje wyjaśnień:
+
+- Jak? – pokazuje reguły wykorzystane do uzyskania wyniku.
+- Dlaczego? – wyjaśnia, dlaczego system zadaje pytanie.
+- Co to? – przedstawia opis poleconego zwierzęcia.
+
+### Weryfikacja bazy wiedzy
+
+Weryfikator sprawdza:
+- Powtórzone identyfikatory reguł.
+- Niezadeklarowane atrybuty i nieznane operatory.
+- Wartości spoza dziedziny.
+- Nieużywane atrybuty i wartości.
+- Warunki niemożliwe do spełnienia.
+- Duplikaty, sprzeczności i pochłanianie reguł.
+- Osiągalność celu głównego.
+
+Wynik weryfikacji własnej bazy:
+[Tutaj wpisz rzeczywisty wynik programu]
+
+### Ograniczenia
+
+Weryfikator nie wykrywa wszystkich konfliktów
+dotyczących nakładających się przedziałów liczbowych.
+Nie gwarantuje również pokrycia wszystkich możliwych
+kombinacji danych wejściowych.
+
+System upraszcza czas opieki do dwóch kategorii:
+poniżej 60 minut oraz co najmniej 60 minut.
+
+Poprawność struktury bazy nie gwarantuje trafności
+rekomendacji zwierzęcia.
