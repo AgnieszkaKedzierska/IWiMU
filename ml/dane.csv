@@ -1,0 +1,501 @@
+﻿sample_id,uczulenie,czas_opieki,wielkosc_mieszkania,kontakt,spacery,zwierze,label_source
+0,tak,140,duże,obserwacja,tak,żółw,rule_engine
+1,nie,15,duże,obserwacja,tak,rybki akwariowe,rule_engine
+2,nie,176,duże,bliski kontakt,nie,kot,rule_engine
+3,nie,92,małe,bliski kontakt,tak,świnka morska,rule_engine
+4,nie,67,małe,bliski kontakt,nie,świnka morska,rule_engine
+5,nie,72,duże,bliski kontakt,tak,pies,rule_engine
+6,tak,41,małe,bliski kontakt,nie,wąż,rule_engine
+7,tak,155,duże,obserwacja,nie,żółw,rule_engine
+8,tak,137,duże,obserwacja,tak,żółw,rule_engine
+9,nie,80,duże,bliski kontakt,nie,kot,rule_engine
+10,nie,35,małe,obserwacja,tak,rybki akwariowe,rule_engine
+11,tak,98,małe,bliski kontakt,nie,agama,rule_engine
+12,nie,134,małe,bliski kontakt,tak,świnka morska,rule_engine
+13,tak,163,małe,obserwacja,tak,gekon,rule_engine
+14,nie,34,małe,obserwacja,nie,rybki akwariowe,rule_engine
+15,tak,59,małe,bliski kontakt,nie,wąż,rule_engine
+16,nie,79,małe,bliski kontakt,nie,świnka morska,rule_engine
+17,nie,17,małe,bliski kontakt,nie,chomik,rule_engine
+18,tak,145,duże,obserwacja,nie,żółw,rule_engine
+19,tak,43,duże,bliski kontakt,tak,wąż,rule_engine
+20,nie,36,duże,obserwacja,nie,rybki akwariowe,rule_engine
+21,nie,141,duże,obserwacja,nie,żółw,rule_engine
+22,tak,141,duże,obserwacja,nie,żółw,rule_engine
+23,nie,6,małe,obserwacja,tak,rybki akwariowe,rule_engine
+24,tak,120,duże,obserwacja,nie,żółw,rule_engine
+25,nie,14,duże,bliski kontakt,nie,chomik,rule_engine
+26,nie,100,małe,bliski kontakt,nie,świnka morska,rule_engine
+27,tak,109,małe,obserwacja,tak,gekon,rule_engine
+28,nie,38,małe,obserwacja,nie,rybki akwariowe,rule_engine
+29,nie,6,małe,bliski kontakt,tak,chomik,rule_engine
+30,nie,50,duże,obserwacja,tak,rybki akwariowe,rule_engine
+31,nie,22,duże,bliski kontakt,nie,chomik,rule_engine
+32,nie,120,małe,obserwacja,tak,gekon,rule_engine
+33,nie,58,małe,obserwacja,tak,rybki akwariowe,rule_engine
+34,tak,16,duże,bliski kontakt,nie,wąż,rule_engine
+35,tak,129,małe,bliski kontakt,nie,agama,rule_engine
+36,nie,27,małe,bliski kontakt,tak,chomik,rule_engine
+37,tak,30,małe,obserwacja,tak,rybki akwariowe,rule_engine
+38,nie,114,duże,obserwacja,nie,żółw,rule_engine
+39,tak,62,małe,obserwacja,nie,gekon,rule_engine
+40,tak,164,małe,bliski kontakt,tak,agama,rule_engine
+41,tak,138,duże,obserwacja,nie,żółw,rule_engine
+42,tak,129,duże,obserwacja,nie,żółw,rule_engine
+43,tak,14,małe,obserwacja,nie,rybki akwariowe,rule_engine
+44,tak,82,duże,obserwacja,nie,żółw,rule_engine
+45,tak,146,duże,bliski kontakt,tak,papuga,rule_engine
+46,tak,155,małe,bliski kontakt,tak,agama,rule_engine
+47,nie,120,małe,obserwacja,nie,gekon,rule_engine
+48,tak,105,małe,bliski kontakt,nie,agama,rule_engine
+49,tak,137,małe,bliski kontakt,tak,agama,rule_engine
+50,tak,89,małe,obserwacja,nie,gekon,rule_engine
+51,tak,122,małe,obserwacja,nie,gekon,rule_engine
+52,nie,30,małe,bliski kontakt,nie,chomik,rule_engine
+53,nie,80,małe,bliski kontakt,nie,świnka morska,rule_engine
+54,tak,4,małe,bliski kontakt,tak,wąż,rule_engine
+55,tak,84,duże,obserwacja,tak,żółw,rule_engine
+56,tak,88,duże,obserwacja,tak,żółw,rule_engine
+57,nie,29,duże,bliski kontakt,tak,chomik,rule_engine
+58,nie,48,duże,obserwacja,nie,rybki akwariowe,rule_engine
+59,nie,153,małe,obserwacja,tak,gekon,rule_engine
+60,tak,149,małe,bliski kontakt,nie,agama,rule_engine
+61,tak,54,duże,obserwacja,tak,rybki akwariowe,rule_engine
+62,nie,121,małe,obserwacja,tak,gekon,rule_engine
+63,nie,132,duże,bliski kontakt,nie,kot,rule_engine
+64,tak,19,duże,bliski kontakt,nie,wąż,rule_engine
+65,tak,42,małe,obserwacja,nie,rybki akwariowe,rule_engine
+66,nie,67,małe,bliski kontakt,tak,świnka morska,rule_engine
+67,nie,174,małe,obserwacja,nie,gekon,rule_engine
+68,nie,52,duże,bliski kontakt,nie,chomik,rule_engine
+69,tak,179,duże,obserwacja,tak,żółw,rule_engine
+70,nie,8,małe,obserwacja,nie,rybki akwariowe,rule_engine
+71,nie,27,duże,obserwacja,nie,rybki akwariowe,rule_engine
+72,nie,161,małe,bliski kontakt,tak,świnka morska,rule_engine
+73,nie,84,małe,obserwacja,nie,gekon,rule_engine
+74,tak,119,małe,obserwacja,nie,gekon,rule_engine
+75,tak,133,duże,obserwacja,tak,żółw,rule_engine
+76,tak,169,duże,obserwacja,tak,żółw,rule_engine
+77,tak,12,duże,bliski kontakt,tak,wąż,rule_engine
+78,nie,32,małe,bliski kontakt,nie,chomik,rule_engine
+79,nie,8,małe,obserwacja,tak,rybki akwariowe,rule_engine
+80,nie,140,małe,bliski kontakt,tak,świnka morska,rule_engine
+81,nie,78,małe,bliski kontakt,tak,świnka morska,rule_engine
+82,tak,41,małe,obserwacja,tak,rybki akwariowe,rule_engine
+83,nie,175,małe,obserwacja,nie,gekon,rule_engine
+84,nie,125,duże,bliski kontakt,tak,pies,rule_engine
+85,tak,156,duże,obserwacja,nie,żółw,rule_engine
+86,tak,133,duże,obserwacja,tak,żółw,rule_engine
+87,tak,102,duże,obserwacja,tak,żółw,rule_engine
+88,nie,54,małe,obserwacja,nie,rybki akwariowe,rule_engine
+89,nie,56,duże,bliski kontakt,tak,chomik,rule_engine
+90,nie,167,małe,obserwacja,nie,gekon,rule_engine
+91,nie,26,duże,bliski kontakt,tak,chomik,rule_engine
+92,nie,25,duże,obserwacja,tak,rybki akwariowe,rule_engine
+93,nie,30,duże,obserwacja,nie,rybki akwariowe,rule_engine
+94,nie,145,małe,obserwacja,nie,gekon,rule_engine
+95,nie,153,małe,bliski kontakt,tak,świnka morska,rule_engine
+96,tak,150,małe,bliski kontakt,tak,agama,rule_engine
+97,tak,60,duże,bliski kontakt,nie,papuga,rule_engine
+98,nie,157,duże,bliski kontakt,tak,pies,rule_engine
+99,tak,21,małe,bliski kontakt,tak,wąż,rule_engine
+100,tak,117,duże,bliski kontakt,tak,papuga,rule_engine
+101,tak,96,małe,obserwacja,tak,gekon,rule_engine
+102,nie,135,duże,bliski kontakt,nie,kot,rule_engine
+103,tak,159,małe,obserwacja,nie,gekon,rule_engine
+104,tak,26,małe,bliski kontakt,tak,wąż,rule_engine
+105,tak,167,małe,bliski kontakt,nie,agama,rule_engine
+106,nie,29,małe,obserwacja,nie,rybki akwariowe,rule_engine
+107,tak,82,małe,bliski kontakt,tak,agama,rule_engine
+108,nie,10,małe,obserwacja,nie,rybki akwariowe,rule_engine
+109,tak,77,duże,bliski kontakt,nie,papuga,rule_engine
+110,nie,71,duże,obserwacja,nie,żółw,rule_engine
+111,nie,133,duże,bliski kontakt,nie,kot,rule_engine
+112,nie,7,małe,obserwacja,nie,rybki akwariowe,rule_engine
+113,tak,41,małe,bliski kontakt,nie,wąż,rule_engine
+114,nie,75,małe,obserwacja,tak,gekon,rule_engine
+115,tak,167,duże,bliski kontakt,tak,papuga,rule_engine
+116,tak,150,małe,obserwacja,tak,gekon,rule_engine
+117,nie,124,małe,bliski kontakt,nie,świnka morska,rule_engine
+118,nie,163,małe,bliski kontakt,tak,świnka morska,rule_engine
+119,nie,104,duże,bliski kontakt,nie,kot,rule_engine
+120,nie,140,duże,obserwacja,nie,żółw,rule_engine
+121,nie,58,duże,bliski kontakt,nie,chomik,rule_engine
+122,nie,83,duże,obserwacja,nie,żółw,rule_engine
+123,nie,45,małe,obserwacja,tak,rybki akwariowe,rule_engine
+124,tak,86,małe,obserwacja,nie,gekon,rule_engine
+125,tak,61,małe,bliski kontakt,tak,agama,rule_engine
+126,nie,59,małe,obserwacja,tak,rybki akwariowe,rule_engine
+127,nie,42,małe,bliski kontakt,nie,chomik,rule_engine
+128,nie,165,duże,obserwacja,nie,żółw,rule_engine
+129,tak,83,duże,bliski kontakt,nie,papuga,rule_engine
+130,tak,118,małe,bliski kontakt,nie,agama,rule_engine
+131,nie,138,duże,obserwacja,tak,pies,rule_engine
+132,tak,133,małe,obserwacja,nie,gekon,rule_engine
+133,nie,91,duże,bliski kontakt,tak,pies,rule_engine
+134,nie,111,duże,obserwacja,nie,żółw,rule_engine
+135,nie,105,małe,bliski kontakt,nie,świnka morska,rule_engine
+136,nie,24,duże,bliski kontakt,tak,chomik,rule_engine
+137,nie,73,duże,obserwacja,nie,żółw,rule_engine
+138,nie,143,duże,bliski kontakt,tak,pies,rule_engine
+139,tak,130,duże,obserwacja,tak,żółw,rule_engine
+140,nie,111,małe,obserwacja,tak,gekon,rule_engine
+141,nie,1,duże,obserwacja,tak,rybki akwariowe,rule_engine
+142,nie,94,duże,bliski kontakt,nie,kot,rule_engine
+143,nie,93,małe,obserwacja,nie,gekon,rule_engine
+144,tak,168,duże,obserwacja,nie,żółw,rule_engine
+145,tak,130,małe,obserwacja,nie,gekon,rule_engine
+146,nie,75,duże,bliski kontakt,tak,pies,rule_engine
+147,nie,132,małe,bliski kontakt,nie,świnka morska,rule_engine
+148,nie,138,duże,obserwacja,nie,żółw,rule_engine
+149,tak,96,małe,obserwacja,tak,gekon,rule_engine
+150,nie,26,małe,bliski kontakt,nie,chomik,rule_engine
+151,tak,133,małe,obserwacja,nie,gekon,rule_engine
+152,tak,100,duże,bliski kontakt,tak,papuga,rule_engine
+153,nie,110,małe,obserwacja,tak,gekon,rule_engine
+154,nie,178,małe,bliski kontakt,nie,świnka morska,rule_engine
+155,nie,76,małe,obserwacja,nie,gekon,rule_engine
+156,nie,115,małe,obserwacja,tak,gekon,rule_engine
+157,nie,5,duże,bliski kontakt,tak,chomik,rule_engine
+158,tak,82,duże,bliski kontakt,tak,papuga,rule_engine
+159,tak,175,małe,obserwacja,tak,gekon,rule_engine
+160,tak,54,duże,bliski kontakt,nie,wąż,rule_engine
+161,nie,98,małe,obserwacja,nie,gekon,rule_engine
+162,tak,159,duże,obserwacja,nie,żółw,rule_engine
+163,nie,7,małe,bliski kontakt,nie,chomik,rule_engine
+164,tak,120,małe,bliski kontakt,nie,agama,rule_engine
+165,tak,123,duże,bliski kontakt,tak,papuga,rule_engine
+166,tak,43,małe,obserwacja,nie,rybki akwariowe,rule_engine
+167,nie,146,małe,obserwacja,nie,gekon,rule_engine
+168,tak,118,duże,obserwacja,tak,żółw,rule_engine
+169,tak,28,małe,bliski kontakt,nie,wąż,rule_engine
+170,nie,145,duże,obserwacja,tak,pies,rule_engine
+171,nie,44,małe,bliski kontakt,nie,chomik,rule_engine
+172,nie,167,małe,bliski kontakt,nie,świnka morska,rule_engine
+173,nie,148,duże,obserwacja,tak,pies,rule_engine
+174,tak,36,małe,obserwacja,nie,rybki akwariowe,rule_engine
+175,nie,97,duże,bliski kontakt,nie,kot,rule_engine
+176,tak,154,małe,obserwacja,nie,gekon,rule_engine
+177,nie,9,małe,obserwacja,tak,rybki akwariowe,rule_engine
+178,tak,128,duże,bliski kontakt,nie,papuga,rule_engine
+179,nie,92,małe,obserwacja,nie,gekon,rule_engine
+180,tak,7,małe,bliski kontakt,tak,wąż,rule_engine
+181,nie,74,małe,obserwacja,tak,gekon,rule_engine
+182,nie,33,małe,bliski kontakt,nie,chomik,rule_engine
+183,tak,98,duże,obserwacja,nie,żółw,rule_engine
+184,nie,103,małe,obserwacja,tak,gekon,rule_engine
+185,nie,97,małe,obserwacja,nie,gekon,rule_engine
+186,nie,126,małe,bliski kontakt,tak,świnka morska,rule_engine
+187,nie,28,małe,obserwacja,nie,rybki akwariowe,rule_engine
+188,nie,73,duże,obserwacja,tak,pies,rule_engine
+189,tak,176,małe,bliski kontakt,tak,agama,rule_engine
+190,tak,55,duże,obserwacja,nie,rybki akwariowe,rule_engine
+191,nie,72,duże,bliski kontakt,tak,pies,rule_engine
+192,tak,73,duże,obserwacja,nie,żółw,rule_engine
+193,nie,108,małe,bliski kontakt,tak,świnka morska,rule_engine
+194,tak,75,małe,obserwacja,tak,gekon,rule_engine
+195,tak,17,duże,obserwacja,nie,rybki akwariowe,rule_engine
+196,nie,127,duże,bliski kontakt,nie,kot,rule_engine
+197,nie,111,małe,obserwacja,nie,gekon,rule_engine
+198,tak,99,małe,obserwacja,nie,gekon,rule_engine
+199,nie,95,małe,bliski kontakt,nie,świnka morska,rule_engine
+200,nie,133,duże,bliski kontakt,tak,pies,rule_engine
+201,nie,153,duże,bliski kontakt,nie,kot,rule_engine
+202,tak,144,małe,obserwacja,nie,gekon,rule_engine
+203,nie,69,małe,obserwacja,tak,gekon,rule_engine
+204,tak,13,duże,bliski kontakt,nie,wąż,rule_engine
+205,tak,14,małe,bliski kontakt,tak,wąż,rule_engine
+206,tak,31,duże,obserwacja,tak,rybki akwariowe,rule_engine
+207,nie,163,małe,obserwacja,nie,gekon,rule_engine
+208,nie,155,małe,obserwacja,nie,gekon,rule_engine
+209,tak,43,duże,bliski kontakt,tak,wąż,rule_engine
+210,nie,66,duże,bliski kontakt,tak,pies,rule_engine
+211,nie,81,duże,obserwacja,tak,pies,rule_engine
+212,nie,124,małe,bliski kontakt,nie,świnka morska,rule_engine
+213,tak,167,duże,obserwacja,tak,żółw,rule_engine
+214,nie,37,duże,bliski kontakt,tak,chomik,rule_engine
+215,tak,128,małe,obserwacja,nie,gekon,rule_engine
+216,nie,179,duże,bliski kontakt,tak,pies,rule_engine
+217,nie,145,duże,bliski kontakt,tak,pies,rule_engine
+218,nie,81,duże,obserwacja,tak,pies,rule_engine
+219,tak,151,duże,obserwacja,tak,żółw,rule_engine
+220,tak,84,duże,obserwacja,tak,żółw,rule_engine
+221,tak,44,duże,bliski kontakt,tak,wąż,rule_engine
+222,nie,42,małe,obserwacja,tak,rybki akwariowe,rule_engine
+223,tak,180,duże,bliski kontakt,tak,papuga,rule_engine
+224,tak,15,małe,obserwacja,nie,rybki akwariowe,rule_engine
+225,nie,154,duże,bliski kontakt,nie,kot,rule_engine
+226,tak,121,duże,bliski kontakt,nie,papuga,rule_engine
+227,tak,131,małe,bliski kontakt,nie,agama,rule_engine
+228,nie,61,duże,bliski kontakt,tak,pies,rule_engine
+229,tak,96,duże,bliski kontakt,nie,papuga,rule_engine
+230,tak,91,małe,bliski kontakt,tak,agama,rule_engine
+231,nie,21,duże,obserwacja,tak,rybki akwariowe,rule_engine
+232,nie,90,duże,bliski kontakt,nie,kot,rule_engine
+233,tak,3,małe,bliski kontakt,nie,wąż,rule_engine
+234,nie,114,małe,obserwacja,tak,gekon,rule_engine
+235,tak,57,małe,obserwacja,tak,rybki akwariowe,rule_engine
+236,nie,167,duże,obserwacja,tak,pies,rule_engine
+237,tak,25,duże,bliski kontakt,tak,wąż,rule_engine
+238,tak,50,małe,bliski kontakt,nie,wąż,rule_engine
+239,nie,129,duże,bliski kontakt,nie,kot,rule_engine
+240,nie,86,duże,bliski kontakt,nie,kot,rule_engine
+241,nie,93,duże,obserwacja,nie,żółw,rule_engine
+242,nie,141,małe,bliski kontakt,tak,świnka morska,rule_engine
+243,tak,91,duże,bliski kontakt,tak,papuga,rule_engine
+244,nie,100,duże,bliski kontakt,tak,pies,rule_engine
+245,nie,19,duże,obserwacja,tak,rybki akwariowe,rule_engine
+246,nie,132,duże,bliski kontakt,nie,kot,rule_engine
+247,tak,0,małe,obserwacja,tak,rybki akwariowe,rule_engine
+248,nie,140,duże,obserwacja,nie,żółw,rule_engine
+249,nie,155,małe,obserwacja,nie,gekon,rule_engine
+250,tak,74,małe,bliski kontakt,nie,agama,rule_engine
+251,tak,40,duże,bliski kontakt,nie,wąż,rule_engine
+252,tak,167,małe,bliski kontakt,tak,agama,rule_engine
+253,tak,9,małe,bliski kontakt,tak,wąż,rule_engine
+254,tak,19,duże,bliski kontakt,nie,wąż,rule_engine
+255,nie,118,duże,obserwacja,nie,żółw,rule_engine
+256,nie,133,małe,bliski kontakt,tak,świnka morska,rule_engine
+257,tak,164,małe,obserwacja,nie,gekon,rule_engine
+258,tak,155,małe,obserwacja,nie,gekon,rule_engine
+259,nie,47,duże,bliski kontakt,tak,chomik,rule_engine
+260,nie,72,duże,bliski kontakt,nie,kot,rule_engine
+261,nie,46,małe,obserwacja,nie,rybki akwariowe,rule_engine
+262,nie,62,duże,bliski kontakt,nie,kot,rule_engine
+263,tak,128,duże,obserwacja,tak,żółw,rule_engine
+264,tak,49,duże,bliski kontakt,nie,wąż,rule_engine
+265,tak,122,małe,bliski kontakt,tak,agama,rule_engine
+266,tak,129,małe,bliski kontakt,nie,agama,rule_engine
+267,nie,115,małe,bliski kontakt,tak,świnka morska,rule_engine
+268,nie,24,małe,bliski kontakt,tak,chomik,rule_engine
+269,nie,154,duże,bliski kontakt,nie,kot,rule_engine
+270,tak,71,małe,bliski kontakt,tak,agama,rule_engine
+271,tak,62,małe,obserwacja,tak,gekon,rule_engine
+272,tak,12,małe,obserwacja,nie,rybki akwariowe,rule_engine
+273,tak,54,małe,bliski kontakt,nie,wąż,rule_engine
+274,nie,62,małe,obserwacja,nie,gekon,rule_engine
+275,nie,174,duże,bliski kontakt,nie,kot,rule_engine
+276,nie,51,małe,bliski kontakt,tak,chomik,rule_engine
+277,tak,101,małe,bliski kontakt,nie,agama,rule_engine
+278,tak,95,duże,bliski kontakt,tak,papuga,rule_engine
+279,nie,112,duże,obserwacja,tak,pies,rule_engine
+280,nie,43,małe,obserwacja,tak,rybki akwariowe,rule_engine
+281,tak,62,duże,obserwacja,tak,żółw,rule_engine
+282,tak,101,małe,bliski kontakt,nie,agama,rule_engine
+283,nie,114,małe,bliski kontakt,tak,świnka morska,rule_engine
+284,nie,180,duże,bliski kontakt,tak,pies,rule_engine
+285,nie,121,duże,obserwacja,nie,żółw,rule_engine
+286,tak,33,małe,bliski kontakt,tak,wąż,rule_engine
+287,tak,77,duże,obserwacja,nie,żółw,rule_engine
+288,nie,92,duże,obserwacja,tak,pies,rule_engine
+289,tak,169,duże,bliski kontakt,tak,papuga,rule_engine
+290,tak,7,małe,obserwacja,nie,rybki akwariowe,rule_engine
+291,tak,178,małe,obserwacja,nie,gekon,rule_engine
+292,nie,56,małe,obserwacja,nie,rybki akwariowe,rule_engine
+293,tak,115,małe,bliski kontakt,tak,agama,rule_engine
+294,nie,126,małe,obserwacja,nie,gekon,rule_engine
+295,tak,88,małe,obserwacja,tak,gekon,rule_engine
+296,tak,0,małe,obserwacja,tak,rybki akwariowe,rule_engine
+297,nie,29,małe,obserwacja,nie,rybki akwariowe,rule_engine
+298,tak,88,małe,obserwacja,tak,gekon,rule_engine
+299,tak,99,duże,obserwacja,nie,żółw,rule_engine
+300,nie,47,małe,obserwacja,nie,rybki akwariowe,rule_engine
+301,tak,165,małe,bliski kontakt,nie,agama,rule_engine
+302,tak,41,duże,obserwacja,tak,rybki akwariowe,rule_engine
+303,nie,87,małe,obserwacja,tak,gekon,rule_engine
+304,nie,128,małe,obserwacja,nie,gekon,rule_engine
+305,tak,57,małe,obserwacja,nie,rybki akwariowe,rule_engine
+306,tak,1,duże,obserwacja,nie,rybki akwariowe,rule_engine
+307,tak,27,małe,bliski kontakt,nie,wąż,rule_engine
+308,tak,43,małe,bliski kontakt,tak,wąż,rule_engine
+309,nie,124,duże,obserwacja,tak,pies,rule_engine
+310,tak,154,duże,bliski kontakt,tak,papuga,rule_engine
+311,tak,162,duże,bliski kontakt,nie,papuga,rule_engine
+312,tak,46,małe,bliski kontakt,nie,wąż,rule_engine
+313,tak,175,duże,bliski kontakt,nie,papuga,rule_engine
+314,tak,65,duże,bliski kontakt,tak,papuga,rule_engine
+315,tak,99,duże,obserwacja,nie,żółw,rule_engine
+316,tak,39,duże,obserwacja,nie,rybki akwariowe,rule_engine
+317,tak,149,małe,bliski kontakt,tak,agama,rule_engine
+318,nie,62,małe,obserwacja,nie,gekon,rule_engine
+319,tak,119,duże,bliski kontakt,nie,papuga,rule_engine
+320,tak,133,duże,obserwacja,tak,żółw,rule_engine
+321,nie,26,duże,obserwacja,tak,rybki akwariowe,rule_engine
+322,nie,26,duże,bliski kontakt,tak,chomik,rule_engine
+323,tak,143,duże,obserwacja,nie,żółw,rule_engine
+324,tak,0,duże,obserwacja,nie,rybki akwariowe,rule_engine
+325,nie,104,duże,obserwacja,tak,pies,rule_engine
+326,nie,162,małe,bliski kontakt,tak,świnka morska,rule_engine
+327,nie,29,duże,obserwacja,tak,rybki akwariowe,rule_engine
+328,nie,9,małe,bliski kontakt,tak,chomik,rule_engine
+329,tak,62,duże,bliski kontakt,nie,papuga,rule_engine
+330,tak,3,małe,bliski kontakt,tak,wąż,rule_engine
+331,tak,153,duże,bliski kontakt,tak,papuga,rule_engine
+332,nie,110,małe,bliski kontakt,nie,świnka morska,rule_engine
+333,tak,136,duże,bliski kontakt,nie,papuga,rule_engine
+334,nie,102,małe,bliski kontakt,nie,świnka morska,rule_engine
+335,nie,27,małe,bliski kontakt,nie,chomik,rule_engine
+336,nie,2,małe,bliski kontakt,tak,chomik,rule_engine
+337,nie,77,małe,bliski kontakt,tak,świnka morska,rule_engine
+338,nie,161,duże,obserwacja,tak,pies,rule_engine
+339,nie,84,małe,obserwacja,nie,gekon,rule_engine
+340,tak,32,duże,obserwacja,nie,rybki akwariowe,rule_engine
+341,nie,178,duże,obserwacja,tak,pies,rule_engine
+342,tak,85,duże,bliski kontakt,nie,papuga,rule_engine
+343,nie,116,małe,obserwacja,nie,gekon,rule_engine
+344,tak,134,duże,bliski kontakt,nie,papuga,rule_engine
+345,nie,171,duże,obserwacja,tak,pies,rule_engine
+346,nie,163,duże,bliski kontakt,nie,kot,rule_engine
+347,nie,91,małe,obserwacja,tak,gekon,rule_engine
+348,tak,134,małe,obserwacja,tak,gekon,rule_engine
+349,nie,178,małe,bliski kontakt,nie,świnka morska,rule_engine
+350,nie,160,duże,obserwacja,nie,żółw,rule_engine
+351,tak,63,duże,bliski kontakt,nie,papuga,rule_engine
+352,tak,74,małe,bliski kontakt,nie,agama,rule_engine
+353,nie,91,małe,obserwacja,tak,gekon,rule_engine
+354,tak,68,małe,obserwacja,nie,gekon,rule_engine
+355,tak,60,małe,obserwacja,nie,gekon,rule_engine
+356,tak,61,małe,bliski kontakt,nie,agama,rule_engine
+357,tak,35,małe,obserwacja,nie,rybki akwariowe,rule_engine
+358,nie,159,małe,obserwacja,tak,gekon,rule_engine
+359,tak,176,małe,obserwacja,nie,gekon,rule_engine
+360,tak,84,małe,obserwacja,tak,gekon,rule_engine
+361,tak,1,małe,obserwacja,nie,rybki akwariowe,rule_engine
+362,tak,118,duże,obserwacja,nie,żółw,rule_engine
+363,tak,42,małe,obserwacja,tak,rybki akwariowe,rule_engine
+364,tak,138,małe,bliski kontakt,nie,agama,rule_engine
+365,nie,19,duże,bliski kontakt,nie,chomik,rule_engine
+366,tak,172,duże,obserwacja,tak,żółw,rule_engine
+367,tak,170,małe,obserwacja,nie,gekon,rule_engine
+368,tak,17,duże,bliski kontakt,nie,wąż,rule_engine
+369,nie,72,duże,bliski kontakt,tak,pies,rule_engine
+370,tak,45,małe,obserwacja,tak,rybki akwariowe,rule_engine
+371,nie,67,duże,bliski kontakt,nie,kot,rule_engine
+372,nie,53,duże,obserwacja,nie,rybki akwariowe,rule_engine
+373,tak,20,duże,obserwacja,nie,rybki akwariowe,rule_engine
+374,tak,37,duże,bliski kontakt,tak,wąż,rule_engine
+375,tak,42,duże,bliski kontakt,tak,wąż,rule_engine
+376,tak,47,małe,bliski kontakt,nie,wąż,rule_engine
+377,tak,117,małe,obserwacja,tak,gekon,rule_engine
+378,tak,44,duże,bliski kontakt,tak,wąż,rule_engine
+379,nie,103,duże,bliski kontakt,tak,pies,rule_engine
+380,nie,96,duże,obserwacja,tak,pies,rule_engine
+381,tak,53,małe,obserwacja,nie,rybki akwariowe,rule_engine
+382,tak,160,małe,bliski kontakt,tak,agama,rule_engine
+383,nie,51,małe,obserwacja,nie,rybki akwariowe,rule_engine
+384,tak,97,duże,obserwacja,tak,żółw,rule_engine
+385,tak,65,małe,obserwacja,nie,gekon,rule_engine
+386,tak,87,duże,bliski kontakt,tak,papuga,rule_engine
+387,tak,67,duże,bliski kontakt,tak,papuga,rule_engine
+388,tak,45,duże,obserwacja,tak,rybki akwariowe,rule_engine
+389,tak,28,duże,obserwacja,tak,rybki akwariowe,rule_engine
+390,nie,110,małe,obserwacja,nie,gekon,rule_engine
+391,tak,95,duże,bliski kontakt,tak,papuga,rule_engine
+392,nie,178,małe,bliski kontakt,nie,świnka morska,rule_engine
+393,nie,67,małe,bliski kontakt,tak,świnka morska,rule_engine
+394,nie,166,duże,obserwacja,nie,żółw,rule_engine
+395,tak,168,małe,obserwacja,nie,gekon,rule_engine
+396,nie,112,małe,bliski kontakt,nie,świnka morska,rule_engine
+397,nie,149,małe,obserwacja,nie,gekon,rule_engine
+398,nie,79,małe,bliski kontakt,nie,świnka morska,rule_engine
+399,tak,100,duże,obserwacja,tak,żółw,rule_engine
+400,nie,11,małe,obserwacja,nie,rybki akwariowe,rule_engine
+401,tak,78,małe,bliski kontakt,nie,agama,rule_engine
+402,tak,71,małe,bliski kontakt,nie,agama,rule_engine
+403,tak,74,duże,bliski kontakt,tak,papuga,rule_engine
+404,tak,119,duże,bliski kontakt,tak,papuga,rule_engine
+405,tak,111,duże,bliski kontakt,tak,papuga,rule_engine
+406,nie,32,małe,bliski kontakt,nie,chomik,rule_engine
+407,nie,105,małe,bliski kontakt,tak,świnka morska,rule_engine
+408,tak,161,duże,bliski kontakt,tak,papuga,rule_engine
+409,nie,81,duże,bliski kontakt,nie,kot,rule_engine
+410,tak,54,małe,bliski kontakt,nie,wąż,rule_engine
+411,tak,132,duże,obserwacja,tak,żółw,rule_engine
+412,nie,101,małe,bliski kontakt,nie,świnka morska,rule_engine
+413,nie,131,duże,obserwacja,tak,pies,rule_engine
+414,tak,117,małe,obserwacja,nie,gekon,rule_engine
+415,tak,84,małe,obserwacja,tak,gekon,rule_engine
+416,nie,16,małe,bliski kontakt,tak,chomik,rule_engine
+417,nie,132,duże,obserwacja,tak,pies,rule_engine
+418,nie,59,duże,obserwacja,tak,rybki akwariowe,rule_engine
+419,nie,170,duże,bliski kontakt,tak,pies,rule_engine
+420,nie,120,małe,obserwacja,nie,gekon,rule_engine
+421,tak,138,małe,obserwacja,tak,gekon,rule_engine
+422,tak,122,duże,bliski kontakt,nie,papuga,rule_engine
+423,tak,173,duże,bliski kontakt,nie,papuga,rule_engine
+424,nie,172,duże,bliski kontakt,nie,kot,rule_engine
+425,tak,55,duże,obserwacja,tak,rybki akwariowe,rule_engine
+426,nie,176,duże,obserwacja,tak,pies,rule_engine
+427,nie,98,małe,bliski kontakt,tak,świnka morska,rule_engine
+428,nie,158,duże,bliski kontakt,tak,pies,rule_engine
+429,tak,31,duże,bliski kontakt,nie,wąż,rule_engine
+430,tak,58,duże,bliski kontakt,nie,wąż,rule_engine
+431,tak,80,duże,bliski kontakt,tak,papuga,rule_engine
+432,nie,44,małe,bliski kontakt,nie,chomik,rule_engine
+433,nie,57,duże,bliski kontakt,nie,chomik,rule_engine
+434,tak,134,duże,bliski kontakt,tak,papuga,rule_engine
+435,nie,19,małe,bliski kontakt,tak,chomik,rule_engine
+436,nie,43,duże,bliski kontakt,nie,chomik,rule_engine
+437,tak,55,małe,obserwacja,nie,rybki akwariowe,rule_engine
+438,tak,74,małe,obserwacja,nie,gekon,rule_engine
+439,nie,52,duże,bliski kontakt,tak,chomik,rule_engine
+440,tak,1,małe,obserwacja,tak,rybki akwariowe,rule_engine
+441,nie,24,duże,obserwacja,tak,rybki akwariowe,rule_engine
+442,nie,140,duże,obserwacja,tak,pies,rule_engine
+443,tak,81,duże,obserwacja,tak,żółw,rule_engine
+444,nie,27,małe,obserwacja,tak,rybki akwariowe,rule_engine
+445,nie,158,duże,obserwacja,nie,żółw,rule_engine
+446,nie,12,duże,obserwacja,nie,rybki akwariowe,rule_engine
+447,nie,45,małe,obserwacja,nie,rybki akwariowe,rule_engine
+448,tak,120,małe,obserwacja,nie,gekon,rule_engine
+449,nie,104,małe,obserwacja,tak,gekon,rule_engine
+450,nie,99,małe,bliski kontakt,tak,świnka morska,rule_engine
+451,nie,144,duże,obserwacja,nie,żółw,rule_engine
+452,tak,180,małe,bliski kontakt,tak,agama,rule_engine
+453,tak,123,duże,obserwacja,nie,żółw,rule_engine
+454,tak,57,małe,obserwacja,tak,rybki akwariowe,rule_engine
+455,tak,38,małe,obserwacja,nie,rybki akwariowe,rule_engine
+456,nie,63,małe,bliski kontakt,nie,świnka morska,rule_engine
+457,nie,164,duże,bliski kontakt,tak,pies,rule_engine
+458,tak,58,małe,bliski kontakt,nie,wąż,rule_engine
+459,nie,30,małe,obserwacja,nie,rybki akwariowe,rule_engine
+460,tak,26,duże,bliski kontakt,nie,wąż,rule_engine
+461,tak,58,małe,obserwacja,nie,rybki akwariowe,rule_engine
+462,tak,12,duże,obserwacja,tak,rybki akwariowe,rule_engine
+463,tak,15,małe,bliski kontakt,nie,wąż,rule_engine
+464,tak,6,małe,bliski kontakt,nie,wąż,rule_engine
+465,nie,61,małe,obserwacja,tak,gekon,rule_engine
+466,tak,155,małe,bliski kontakt,nie,agama,rule_engine
+467,nie,82,duże,obserwacja,tak,pies,rule_engine
+468,tak,71,duże,bliski kontakt,nie,papuga,rule_engine
+469,tak,59,duże,obserwacja,nie,rybki akwariowe,rule_engine
+470,nie,135,duże,obserwacja,tak,pies,rule_engine
+471,tak,74,małe,bliski kontakt,tak,agama,rule_engine
+472,nie,136,duże,obserwacja,nie,żółw,rule_engine
+473,tak,61,małe,obserwacja,tak,gekon,rule_engine
+474,tak,148,małe,obserwacja,nie,gekon,rule_engine
+475,nie,154,małe,bliski kontakt,nie,świnka morska,rule_engine
+476,tak,81,duże,obserwacja,tak,żółw,rule_engine
+477,nie,172,duże,bliski kontakt,nie,kot,rule_engine
+478,tak,34,duże,obserwacja,tak,rybki akwariowe,rule_engine
+479,nie,171,małe,obserwacja,nie,gekon,rule_engine
+480,tak,102,duże,bliski kontakt,tak,papuga,rule_engine
+481,nie,67,duże,obserwacja,tak,pies,rule_engine
+482,nie,8,duże,bliski kontakt,tak,chomik,rule_engine
+483,tak,112,małe,obserwacja,tak,gekon,rule_engine
+484,tak,137,małe,bliski kontakt,tak,agama,rule_engine
+485,nie,28,małe,bliski kontakt,tak,chomik,rule_engine
+486,tak,94,małe,obserwacja,tak,gekon,rule_engine
+487,nie,115,duże,bliski kontakt,tak,pies,rule_engine
+488,tak,0,małe,obserwacja,nie,rybki akwariowe,rule_engine
+489,nie,140,duże,bliski kontakt,tak,pies,rule_engine
+490,nie,161,małe,obserwacja,nie,gekon,rule_engine
+491,tak,152,duże,obserwacja,tak,żółw,rule_engine
+492,tak,38,małe,bliski kontakt,tak,wąż,rule_engine
+493,tak,54,duże,obserwacja,tak,rybki akwariowe,rule_engine
+494,nie,17,małe,obserwacja,tak,rybki akwariowe,rule_engine
+495,tak,94,małe,obserwacja,tak,gekon,rule_engine
+496,nie,155,małe,obserwacja,tak,gekon,rule_engine
+497,tak,44,małe,bliski kontakt,tak,wąż,rule_engine
+498,tak,47,duże,bliski kontakt,tak,wąż,rule_engine
+499,tak,145,duże,obserwacja,nie,żółw,rule_engine

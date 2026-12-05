@@ -1,0 +1,28 @@
+|--- remainder__czas_opieki <= 59.50
+|   |--- sym__kontakt_bliski kontakt <= 0.50
+|   |   |--- class: rybki akwariowe
+|   |--- sym__kontakt_bliski kontakt >  0.50
+|   |   |--- sym__uczulenie_tak <= 0.50
+|   |   |   |--- class: chomik
+|   |   |--- sym__uczulenie_tak >  0.50
+|   |   |   |--- class: wąż
+|--- remainder__czas_opieki >  59.50
+|   |--- sym__wielkosc_mieszkania_duże <= 0.50
+|   |   |--- sym__kontakt_obserwacja <= 0.50
+|   |   |   |--- sym__uczulenie_tak <= 0.50
+|   |   |   |   |--- class: świnka morska
+|   |   |   |--- sym__uczulenie_tak >  0.50
+|   |   |   |   |--- class: agama
+|   |   |--- sym__kontakt_obserwacja >  0.50
+|   |   |   |--- class: gekon
+|   |--- sym__wielkosc_mieszkania_duże >  0.50
+|   |   |--- sym__kontakt_bliski kontakt <= 0.50
+|   |   |   |--- sym__uczulenie_tak <= 0.50
+|   |   |   |   |--- class: pies
+|   |   |   |--- sym__uczulenie_tak >  0.50
+|   |   |   |   |--- class: żółw
+|   |   |--- sym__kontakt_bliski kontakt >  0.50
+|   |   |   |--- sym__uczulenie_nie <= 0.50
+|   |   |   |   |--- class: papuga
+|   |   |   |--- sym__uczulenie_nie >  0.50
+|   |   |   |   |--- class: kot

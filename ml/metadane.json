@@ -1,0 +1,40 @@
+{
+  "nazwa": "Zakup zwierzęcia domowego",
+  "generator": "ml/generator.py",
+  "seed": 42,
+  "n_losowan": 500,
+  "n_zapisanych": 500,
+  "n_luk": 0,
+  "liczba_unikalnych_wejsc": 455,
+  "liczba_powtorzen": 45,
+  "etykieta": "zwierze",
+  "wejscia_X": [
+    "uczulenie",
+    "czas_opieki",
+    "wielkosc_mieszkania",
+    "kontakt",
+    "spacery"
+  ],
+  "niedozwolone_w_X": [
+    "sample_id",
+    "label_source",
+    "kategoria_czasu",
+    "profil_opieki",
+    "zwierze"
+  ],
+  "szum_etykiet": 0.0,
+  "liczba_regul": 24,
+  "etykiety_z": "wynik wnioskowania w przód (nie opinia eksperta)",
+  "liczebnosci_klas": {
+    "agama": 36,
+    "chomik": 37,
+    "gekon": 90,
+    "kot": 24,
+    "papuga": 40,
+    "pies": 43,
+    "rybki akwariowe": 84,
+    "wąż": 45,
+    "świnka morska": 40,
+    "żółw": 61
+  }
+}
