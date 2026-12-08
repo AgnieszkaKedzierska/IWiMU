@@ -91,3 +91,13 @@ poniżej 60 minut oraz co najmniej 60 minut.
 
 Poprawność struktury bazy nie gwarantuje trafności
 rekomendacji zwierzęcia.
+
+### Uzasadnienie wyboru modelu
+
+Do strojenia drzewa decyzyjnego wykorzystano GridSearchCV 
+oraz pięciokrotną walidację krzyżową StratifiedGroupKFold. 
+Przetestowano 21 kombinacji parametrów, a najlepszy model wybrano 
+na podstawie najwyższej wartości macro-F1. 
+W przypadku remisu preferowano prostsze drzewo, aby ograniczyć ryzyko przeuczenia.
+
+Zastosowany model dobrze odtwarza decyzje systemu ekspertowego.

@@ -1,0 +1,29 @@
+{
+  "metryka_wyboru": "f1_macro",
+  "metoda_cv": "StratifiedGroupKFold",
+  "n_splits": 5,
+  "seed": 42,
+  "liczba_kombinacji": 21,
+  "liczba_przypadkow_treningowych": 396,
+  "liczba_unikalnych_grup_treningowych": 364,
+  "najlepsze_parametry": {
+    "drzewo__max_depth": 5,
+    "drzewo__min_samples_leaf": 1
+  },
+  "f1_macro_cv_srednia": 1.0,
+  "f1_macro_cv_sd": 0.0,
+  "glebokosc_drzewa": 5,
+  "liczba_lisci": 12,
+  "klasy": [
+    "agama",
+    "chomik",
+    "gekon",
+    "kot",
+    "papuga",
+    "pies",
+    "rybki akwariowe",
+    "wąż",
+    "świnka morska",
+    "żółw"
+  ]
+}

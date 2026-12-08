@@ -1,0 +1,9 @@
+{
+  "klasa_dodatnia": "pies",
+  "strategia": "one-vs-rest",
+  "zbior": "trening Z4 – predykcje out-of-fold, 5 foldów",
+  "support": 30,
+  "liczba_przypadkow_oof": 396,
+  "auc": 1.0,
+  "test_Z6": "nieużyty"
+}

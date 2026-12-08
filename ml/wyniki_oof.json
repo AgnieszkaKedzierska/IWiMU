@@ -1,0 +1,19 @@
+{
+  "zbior": "wyłącznie trening z Z4, out-of-fold (5 foldów)",
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "balanced_accuracy": 1.0,
+  "liczba_przypadkow": 396,
+  "klasy": [
+    "agama",
+    "chomik",
+    "gekon",
+    "kot",
+    "papuga",
+    "pies",
+    "rybki akwariowe",
+    "wąż",
+    "świnka morska",
+    "żółw"
+  ]
+}

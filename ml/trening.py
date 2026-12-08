@@ -34,7 +34,6 @@ CECHY = [
     "spacery"
 ]
 
-# Cechy kategoryczne
 SYMB = [
     "uczulenie",
     "wielkosc_mieszkania",
@@ -77,7 +76,7 @@ print("\n=== REGUŁY DRZEWA ===")
 print(reguly)
 
 
-(FOLDER / "reguly_drzewa.txt").write_text(
+(FOLDER / "drzewo.txt").write_text(
     reguly,
     encoding="utf-8"
 )
@@ -107,5 +106,4 @@ print("Liczba przypadków treningowych:", len(trening))
 print("Liczba klas:", y_train.nunique())
 print("Głębokość drzewa:", drzewo.get_depth())
 print("Liczba liści:", drzewo.get_n_leaves())
-print("Zapisano reguly_drzewa.txt oraz drzewo.png")
-print("Zbiór testowy pozostaje odłożony do Z6.")
+print("Zapisano drzewo.txt oraz drzewo.png")
