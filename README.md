@@ -1,4 +1,4 @@
-## Konsultacja wstecz
+### Konsultacja wstecz
 Przykładowa konsultacja systemu ekspertowego wspomagającego
 wybór zwierzęcia domowego:
 
@@ -28,7 +28,7 @@ niezbędne do podjęcia decyzji.
 System zadał pięć pytań i na podstawie uzyskanych odpowiedzi
 oraz reguł z bazy wiedzy wyznaczył decyzję końcową.
 
-## Strategia rozwiązywania konfliktów reguł
+### Strategia rozwiązywania konfliktów reguł
 W silniku zastosowano strategię pierwszej pasującej reguły.
 Jeżeli warunki kilku reguł są spełnione, a ich wnioski są
 sprzeczne, pierwszeństwo ma reguła sprawdzona jako pierwsza.
